@@ -37,7 +37,7 @@ Run from `main` with a clean worktree.
    - publishes to Open VSX with `ovsx publish --trusted-publishing --no-dependencies`
    - creates the GitHub release with `changelogithub`
 
-   Watch it at: https://github.com/0froq/shikimoku/actions/workflows/release.yml
+   Watch it at: https://github.com/trimwork/shikimoku/actions/workflows/release.yml
 
 4. Check both listings and the GitHub release page after the workflow finishes.
 
@@ -49,8 +49,8 @@ No `VSCE_PAT`, `OVSX_PAT`, or other publish secret is stored in GitHub. Both reg
 
 Policy settings that must stay in sync with the repository:
 
-- VS Code Marketplace: publisher `froQ`, Trusted Publishing policy with Repository owner `0froq`, Repository `shikimoku`, Workflow `release.yml`, Environment empty.
-- Open VSX: namespace `froQ`, trusted publisher for the `shikimoku` extension with Repository owner `0froq`, Repository `shikimoku`, Workflow `release.yml`, Environment empty.
+- VS Code Marketplace: publisher `froQ`, Trusted Publishing policy with Repository owner `trimwork`, Repository `shikimoku`, Workflow `release.yml`, Environment empty.
+- Open VSX: namespace `froQ`, trusted publisher for the `shikimoku` extension with Repository owner `trimwork`, Repository `shikimoku`, Workflow `release.yml`, Environment empty.
 
 If the workflow file is renamed, or the repository moves, update both policies to match.
 
