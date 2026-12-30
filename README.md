@@ -1,9 +1,9 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/0froq/shikimoku/main/resources/icon.png" width="28" height="28" alt="shikimoku"> shikimoku</h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/trimwork/shikimoku/main/resources/icon.png" width="28" height="28" alt="shikimoku"> shikimoku</h1>
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=froQ.shikimoku"><img src="https://badgen.net/vs-marketplace/v/froQ.shikimoku?color=333333&labelColor=cccccc" alt="VS Code Marketplace"></a>
   <a href="https://open-vsx.org/extension/froQ/shikimoku"><img src="https://badgen.net/open-vsx/v/froQ/shikimoku?color=333333&labelColor=cccccc" alt="Open VSX"></a>
-  <a href="https://github.com/0froq/shikimoku/stargazers"><img src="https://badgen.net/github/stars/0froq/shikimoku?color=333333&labelColor=cccccc&icon=star" alt="Stars"></a>
+  <a href="https://github.com/trimwork/shikimoku/stargazers"><img src="https://badgen.net/github/stars/trimwork/shikimoku?color=333333&labelColor=cccccc&icon=star" alt="Stars"></a>
   <a href="LICENSE"><img src="https://badgen.net/badge/license/MIT/333333?labelColor=cccccc" alt="License"></a>
 </p>
 
@@ -71,7 +71,7 @@ GitHub: [@0froq](https://github.com/0froq)
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/chart?repos=0froq/shikimoku&type=date&legend=bottom-right)](https://www.star-history.com/?repos=0froq%2Fshikimoku&type=date)
+[![Star History Chart](https://api.star-history.com/chart?repos=trimwork/shikimoku&type=date&legend=bottom-right)](https://www.star-history.com/?repos=trimwork%2Fshikimoku&type=date)
 
 ## License
 
